@@ -1,6 +1,6 @@
 ## Array
   **Array** is a container which can be use to store a **fix** number of data of **same type**.
-  The data are stored on a contiguous[each memory is adjacent to each other] block of memory.
+  The data are stored on a contiguous block of memory, this means that each elements is on after another.
   
 ### Properties of an Array
  * Has a fix size.
