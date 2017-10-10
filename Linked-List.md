@@ -1,7 +1,6 @@
 ## Linked List
 
  Linked List is a linear data structure where each element is a separate object.
-
  Unlike [Array](https://github.com/lorwind/myRepo/wiki/Array "Array"), linked list elements are stored on non-contiguous memory location.
 
 #### Properties of a Linked List
