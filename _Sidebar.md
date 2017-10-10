@@ -1,3 +1,4 @@
 ***Lorwin's Online Notes***
 
-[Array](https://github.com/lorwind/myRepo/wiki/Array)
+[Data Structure](https://github.com/lorwind/myRepo/wiki/Data-Structure "Data Structure")
+* [Array](https://github.com/lorwind/myRepo/wiki/Array "Array")
