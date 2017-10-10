@@ -2,32 +2,40 @@
   **Array** is a container which can be use to store a **fix** number of data of **same type**.
   The data are stored on a contiguous[each memory is adjacent to each other] block of memory.
   
-  The example below defines and initialized array with 5 elements
+### Properties of an Array
+ * Has a fix size.
+ * Stores element in a contiguous memory location.
+ * Accessing next element to the last results overflow.
+ * We can access an element by using its index.
+ * Index is the location on the element on array, it always starts with 0.
 
+This is how we define an Array with size 5 in C++. We initialize all elements of the array to 0.
 ```cpp
 #include <iostream>
 
 int main()
 {
-    /*
-    *  The 5 between square bracket tells the compiler
-    *  to create an array which can store five elements of type int
-    */
-    int myArray[5] = {1,2,3,4,5};
-
-    std::cout << myArray[0] << std::endl;
-    std::cout << myArray[1] << std::endl;
-    std::cout << myArray[2] << std::endl;
-    std::cout << myArray[3] << std::endl;
-    std::cout << myArray[4] << std::endl;
- 
+    int myArray[5] = {0};
     return 0;
 }
 ```
 
-  Array consist of an index which is basically the location of the element.
+### Basic Operation
+ * Accessing
+ * Insertion
+ * Deletion
 
-  Important Note:
-  * Array has a fixed size
-  * We can access an element by using index
-  * Index starts with 0
+#### Accessing an element of array
+We will be using index to access the the first element of array.
+```cpp
+ std::cout << myArray[0] << std::endl;
+```
+
+#### Inserting an element
+When inserting an element, we first need to access the element and use ***assignment operator*** to insert.
+Here we insert int 5 to the last element.
+```cpp
+ myArray[4] = 5;
+```
+
+
