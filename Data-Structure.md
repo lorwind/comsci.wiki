@@ -20,4 +20,6 @@ The purpose of this wiki is to explain the different types of data structure
   An array is a container which can be use to store a fix number of data of the same type.
   The data are stored on a contiguous[each memory is adjacent to each other] block of memory.
 
-  `#include <iostream>`
+```c_cpp
+#include <iostream>
+```
