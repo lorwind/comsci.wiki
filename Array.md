@@ -48,15 +48,26 @@ void insertElement(int* arr, int arrSize, int element, int pos)
 }
 ```
 
-
-Example:
-
-Here we insert integer 100 to the 3rd element, please note that the last element will be discarded since the size of array is already full.
+#### Deletion of element
+Basically we will shift to the left the elements after the deleted element.
 
 ```cpp
- #include <iostream>
+void deleteElement(int* arr, int arrSize, int pos)
+{
+    for (int it = pos; it < arrSize; ++it)
+    {
+        *(arr + it) = *(arr + it + 1);
+    }
+    *(arr + (arrSize-1)) = 0;
+}
+```
+
+#### Insertion and Deletion in ACTION
+```cpp
+#include <iostream>
 
 void insertElement(int* arr, int arrSize, int element, int pos);
+void deleteElement(int* arr, int arrSize, int pos);
 void printArray(int* arr, int arrSize);
 
 int main()
@@ -65,8 +76,12 @@ int main()
     std::cout << "My Array" << std::endl;
     printArray(myArray,5);
 
-    std::cout << "Insert 100 on 3rd element" << std::endl;
-    insertElement(myArray,5, 100, 2);
+    std::cout << "Delete 3rd element" << std::endl;
+    deleteElement(myArray,5, 2);
+    printArray(myArray,5);
+
+    std::cout << "Insert 3 on 3rd element" << std::endl;
+    insertElement(myArray,5, 3, 2);
     printArray(myArray,5);
 
     return 0;
@@ -78,23 +93,26 @@ void insertElement(int* arr, int arrSize, int element, int pos)
     {
         *(arr+it+1) = *(arr+it);
     }
-
     *(arr+pos) = element;
+}
+
+void deleteElement(int* arr, int arrSize, int pos)
+{
+    for (int it = pos; it < arrSize; ++it)
+    {
+        *(arr + it) = *(arr + it + 1);
+    }
+    *(arr + (arrSize-1)) = 0;
 }
 
 void printArray(int* arr, int arrSize)
 {
     std::cout << "{ ";
-
     for (int it = 0; it < arrSize; ++it)
     {
-
         std::cout << *(arr+it) << (it ==  (arrSize-1) ? " " : ", ");
     }
-    
-    std::cout << "}" << std::endl;
-
+    std::cout << "}" << "\n\n";
 }
 ```
-
 
