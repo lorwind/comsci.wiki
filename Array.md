@@ -25,15 +25,16 @@ int main()
  * Insertion
  * Deletion
 
-#### Accessing an element of array
+#### Accessing and Updating and element of array
 We will be using index to access the the first element of array.
 ```cpp
  std::cout << myArray[0] << std::endl;
+ myArray[0] = 5;  //Updating
 ```
 
 #### Inserting an element
-When inserting an element, we first need to access the element and use ***assignment operator*** to insert.
-Here we insert int 5 to the last element, please note that the last element will be discarded since the size of array is already full.
+When inserting an element to a given index on an array, we first need to shift the elements to the right starting in the given index .
+Here we insert integer 100 to the 3rd element, please note that the last element will be discarded since the size of array is already full.
 ```cpp
  #include <iostream>
 
