@@ -14,8 +14,8 @@
 
 Design Pattern
 * Creational
-  * Abstract Factory Pattern
-  * Singleton
+  * [Abstract Factory Pattern](https://github.com/lorwind/myRepo/wiki/Abstract-Factory "Abstract Factory")
+  * [Singleton](https://github.com/lorwind/myRepo/wiki/Singleton "Singleton")
 * Structural
 * Behavioral
 
