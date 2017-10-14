@@ -33,9 +33,49 @@ We will be using index to access the the first element of array.
 
 #### Inserting an element
 When inserting an element, we first need to access the element and use ***assignment operator*** to insert.
-Here we insert int 5 to the last element.
+Here we insert int 5 to the last element, please note that the last element will be discarded since the size of array is already full.
 ```cpp
- myArray[4] = 5;
+ #include <iostream>
+
+void insertElement(int* arr, int arrSize, int element, int pos);
+void printArray(int* arr, int arrSize);
+
+int main()
+{
+    int myArray[5] = {1,2,3,4,5};
+    std::cout << "My Array" << std::endl;
+    printArray(myArray,5);
+
+    std::cout << "My  New Array" << std::endl;
+    insertElement(myArray,5, 100, 2);
+    printArray(myArray,5);
+
+    return 0;
+}
+
+void insertElement(int* arr, int arrSize, int element, int pos)
+{
+    for (int it = arrSize - 2; it >= pos; --it)
+    {
+        *(arr+it+1) = *(arr+it);
+    }
+
+    *(arr+pos) = element;
+}
+
+void printArray(int* arr, int arrSize)
+{
+    std::cout << "{ ";
+
+    for (int it = 0; it < arrSize; ++it)
+    {
+
+        std::cout << *(arr+it) << (it ==  (arrSize-1) ? " " : ", ");
+    }
+    
+    std::cout << "}" << std::endl;
+
+}
 ```
 
 
