@@ -15,6 +15,8 @@
 Design Pattern
 * Creational
   * Abstract Factory Pattern
+  * Singleton
+* Structural
 * Behavioral
 
 
