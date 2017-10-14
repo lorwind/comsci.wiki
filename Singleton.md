@@ -8,15 +8,15 @@ Is a design pattern that limits the class to have **One and only one** instance/
 
 class Singleton
 {
-private:
-    Singleton(); //Default constructor
-    Singleton(const Singleton&) = delete; //Copy-constructor
-    Singleton& operator=(const Singleton&) = delete; //Assignment Operator
-
 public:
     ~Singleton();
     static Singleton* getInstance();
     void instanceAddress();
+
+private:
+    Singleton(); //Default constructor
+    Singleton(const Singleton&) = delete; //Copy-constructor
+    Singleton& operator=(const Singleton&) = delete; //Assignment Operator
 };
 
 Singleton::Singleton()
